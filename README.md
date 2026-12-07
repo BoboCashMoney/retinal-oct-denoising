@@ -28,6 +28,12 @@ Each filter is applied to the full image before the evaluation regions are extra
 
 The original tissue patch had a standard deviation of **0.0298**.
 
+## Summary Figure
+
+![Retinal OCT denoising comparison: scan images, boundary brightness profiles, and processing times](OCT_Denoising_Summary_Figure.png)
+
+*Image-quality comparisons use one scan. Processing times are totals for one batch of five retinal OCT images per filter.*
+
 | Filter | Selected settings | Patch standard deviation | Total time for five images |
 |---|---|---:|---:|
 | Gaussian | sigma = 2.8 | 0.0150 | 0.0584 s |
@@ -67,8 +73,8 @@ These results describe the selected images and settings rather than establishing
 
 4. Open the notebook and run the cells from top to bottom.
 
-The evaluation coordinates are specific to the main sample. If different images are used, inspect and update the selected tissue patch and boundary strip.
+The evaluation coordinates are specific to the main sample. If different images are used, inspect and update the lines of code specific to the images from the data folder.
 
 ## Coding and Learning
 
-I wrote most of the notebook’s code myself. I used AI as a tutor to understand image-processing concepts and Python libraries, drawing inspiration from example snippets while developing my own implementation.
+I wrote most of the notebook’s code myself. I used AI as a tutor to understand image-processing concepts and Python libraries, drawing inspiration from example snippets while developing my own implementation. I did use AI to help me format this readme.
