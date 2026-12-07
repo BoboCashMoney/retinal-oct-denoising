@@ -26,9 +26,6 @@ Each filter is applied to the full image before the evaluation regions are extra
 
 ## Results
 
-The original tissue patch had a standard deviation of **0.0298**.
-
-## Summary Figure
 
 ![Retinal OCT denoising comparison: scan images, boundary brightness profiles, and processing times](OCT_Denoising_Summary_Figure.png)
 
